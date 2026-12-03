@@ -1,0 +1,147 @@
+/* Configurações gerais da página */
+
+header {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #202b3c;
+    color: #f3f4f6;
+    border-bottom: 2px solid #38bdf8;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111827;
+    color: #f3f4f6;
+}
+
+/* Menu de navegação */
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto 0;
+    padding: 15px;
+    background-color: #1f2937;
+    border-radius: 10px;
+    max-width: 700px;
+}
+
+/* Links do menu */
+.menu a {
+    color: #f3f4f6;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse sobre os links do menu */
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* Acessibilidade do menu de navegação */
+.menu a:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 5px;
+    border-radius: 3px;
+}
+
+/* Organização das três seções com Flexbox */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Estilização das seções */
+.secao {
+    background-color: #1f2937;
+    flex: 1 1 300px;
+    max-width: 420px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito ao passar o mouse sobre as seções */
+.secao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Estilização dos títulos */
+.titulo {
+    color: #38bdf8;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #374151;
+}
+
+/* Configuração das imagens */
+.secao img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse sobre as imagens */
+.secao img:hover {
+    transform: scale(1.03);
+}
+
+/* Legendas das imagens */
+figcaption {
+    text-align: center;
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+
+/* Textos explicativos */
+.secao p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #d1d5db;
+}
+
+/* Links dentro das seções */
+.secao a {
+    color: #38bdf8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse sobre os links das seções */
+.secao a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    background-color: #202b3c;
+    color: #d1d5db;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 30px;
+    border-top: 2px solid #38bdf8;
+    transition: border-color 0.3s ease;
+}
+
+/* Efeito de destaque no rodapé */
+footer:hover {
+    border-top-color: #7dd3fc;
+}
